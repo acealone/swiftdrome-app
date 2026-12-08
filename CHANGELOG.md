@@ -2,6 +2,82 @@
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-08
+
+- Internet radio: play the radio stations from your server, from a new Home shelf or Library > Radio Stations, in a full player with next and previous to change station and the song playing on the lock screen.
+
+- Plays and favorites made while offline are no longer lost: they wait on the phone and go to the server, a few seconds apart, once it can be reached again.
+
+- Settings > Home Screen > Other Devices: turn off the card that offers to continue music from your other devices, hide it for paused music or for single devices, and skip the "Now playing here" confirmation.
+
+- Equalizer: give AirPods and other headphones, the car and speakers their own curve, and the app switches to the right one when the output changes.
+
+- Continue on another device: open SwiftDrome on your iPad and Home offers to pick up right where your iPhone stopped, even hours after you paused, with the whole queue.
+
+- Rate songs with one to five stars from any song menu, and find your four- and five-star songs in the new Top Rated shelf on Home.
+
+- SwiftDrome Wrapped: your year in review under Library, with minutes listened, top artists and favorite decade, counted on your device from the songs you play from now on.
+
+- Library Check (Settings > Library) lists albums without a cover, duplicate albums with what sets the copies apart, duplicate songs and each kind of missing tag, and opens any album with a way back to the list.
+
+- Audiobooks and podcasts remember where you stopped through your server's bookmarks, across devices, show their chapters in the player, and tell you how many minutes are left in the chapter and the whole listen.
+
+- Import a Spotify or Apple Music playlist from its share link, or from a CSV or text export, into a new playlist from your library, with a list of the songs you don't have that you can request from Lidarr.
+
+- Discover: a fresh deck of 20 song snippets every morning, opened from the Home toolbar. Swipe right to like, left to dislike, up to skip, and what you like shapes your auto queue and Made For You playlists.
+
+- Settings > Acknowledgements now credits ListenBrainz, whose data powers its listener counts, mixes and playlists in the app.
+
+- Siri: “Play Sean Paul” now starts a radio for the artist instead of saying it can't find it, and naming a song starts a radio from it instead of playing its album. Siri also understands decades (“music from the 80s”) and “play more like this”.
+
+- Your albums and artists now show up in the iPhone search, where Siri and Apple Intelligence can find them too; tap one to open it in SwiftDrome.
+
+- Settings > Siri & Shortcuts lists everything you can say to Siri and do in the Shortcuts app, in your language.
+
+- Search for a mood like "winter cozy mix" and tap Make at the end of the results for a playlist from your own library, made on your iPhone or with ListenBrainz tags (Settings > Library > Playlists).
+
+- The playlist generator opens as a page instead of a sheet, so the mini player stays in reach while you preview a playlist.
+
+- Smart Order: order playlists, generated playlists and the queue like a DJ, smooth, building up, winding down or in waves, from BPM, moods, loudness and genres; in the queue it stays on and sorts in new songs.
+
+- ListenBrainz: mixes and artist suggestions on Home now rank artists by how similar they really are, so a rapper no longer brings up AC/DC.
+
+- Pause for Navigation can now be set separately for podcasts, so an episode can stop for spoken directions while music is only turned down.
+
+- Tapping a music request notification no longer crashes the app.
+
+- Reinstalling the app no longer brings back notifications for music requests you already handled.
+
+- Lidarr: Home suggests artists you might like that aren't in your library yet, each with a picture and their albums one tap away.
+
+- Lidarr: follow an artist to get their new releases automatically, and swipe through what's coming up in Coming Soon on Home.
+
+- Lidarr: albums Lidarr can fetch in better quality offer an Upgrade on their page.
+
+- Requests: tap a request to see it in full, with the note whoever asked wrote; admins also see the note right in the list of requests waiting for them.
+
+- Lidarr: requests, missing albums and the artist pages now look and work like the rest of the app. Everything on its way shows one download ring, Lidarr's queue lives in Library · Requests, and pulling up a request sheet shows the album's full tracklist.
+
+- The play, shuffle and menu buttons on Downloaded no longer sit against the edges of the screen.
+
+- The sideload IPA is now about 6 MB to download instead of 32 MB.
+
+- The Home Screen widget now sits on the same Liquid Glass card as other widgets instead of a flat grey one.
+
+- Buy me a coffee is back in Settings, under Support.
+
+- Sign in with a Navidrome API key instead of your password (Navidrome 0.65 or newer), or switch an existing login over in Settings, Account.
+
+- Last.fm: scrobble straight from your phone, so your plays still reach Last.fm when Navidrome no longer sends them.
+
+- Search finds songs by a line of their lyrics when nothing else matches.
+
+- Lidarr: Search now finds songs too, also when you type the artist after the title. Requesting one asks for the album it is on, so a song out on a single and an album shows up once, as the album.
+
+- A Home Screen widget: a mini player while music plays, with a playlist of your choice one tap away.
+
+- Jams: the App Clip no longer shows an error about LiveContainer while it looks for Jams nearby.
+
 ## [1.4.0] - 2026-11-23
 
 - Jams: guests without the app can scan the QR code on the host's Jam screen and join instantly through an App Clip, no download, server or code needed.
