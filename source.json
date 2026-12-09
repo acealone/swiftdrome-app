@@ -493,19 +493,19 @@
       "beta": true,
       "subtitle": "Rolling build of the latest development commit",
       "localizedDescription": "Unsigned nightly build of SwiftDrome, replaced on every nightly run. Installs alongside the stable app, with its own icon, library cache and server login.",
-      "version": "1.5.0-nightly.20261208.eda1d2c",
-      "versionDate": "2026-12-08T14:44:59Z",
+      "version": "1.5.0-nightly.20261209.62a001a",
+      "versionDate": "2026-12-09T17:04:59Z",
       "downloadURL": "https://github.com/acealone/swiftdrome-app/releases/download/nightly/SwiftDrome.ipa",
-      "size": 6965027,
-      "versionDescription": "Unsigned nightly build of commit eda1d2c, built 2026-12-08T14:44:59Z. Replaced on every nightly build.",
+      "size": 6981246,
+      "versionDescription": "Unsigned nightly build of commit 62a001a, built 2026-12-09T17:04:59Z. Replaced on every nightly build.",
       "minOSVersion": "26.0",
       "versions": [
         {
-          "version": "1.5.0-nightly.20261208.eda1d2c",
-          "date": "2026-12-08T14:44:59Z",
+          "version": "1.5.0-nightly.20261209.62a001a",
+          "date": "2026-12-09T17:04:59Z",
           "downloadURL": "https://github.com/acealone/swiftdrome-app/releases/download/nightly/SwiftDrome.ipa",
-          "size": 6965027,
-          "localizedDescription": "Unsigned nightly build of commit eda1d2c, built 2026-12-08T14:44:59Z. Replaced on every nightly build.",
+          "size": 6981246,
+          "localizedDescription": "Unsigned nightly build of commit 62a001a, built 2026-12-09T17:04:59Z. Replaced on every nightly build.",
           "minOSVersion": "26.0"
         }
       ]
