@@ -1,33 +1,11 @@
-# SwiftDrome Source
+# SwiftDrome
 
-An AltStore/SideStore-compatible app source for SwiftDrome, a native iOS Subsonic/OpenSubsonic client.
-
-## Adding this source
-
-Add the following URL to your sideloading client (AltStore, SideStore, LiveContainer, etc.):
-
-```
-https://raw.githubusercontent.com/acealone/swiftdrome-app/main/source.json
-```
+A native iOS Subsonic/OpenSubsonic client. This repository holds its public changelog; the app is available on TestFlight, with the App Store version coming soon. See https://swiftdrome.app for how to get it.
 
 ## Requirements
 
 - **iOS 26 or later.** iPhone and iPad.
 - **Your own music server.** Navidrome is what the app is built and tested against; other Subsonic-compatible servers work too, as far as they support the same features.
-
-## About the builds
-
-Builds are unsigned `.ipa`s built from the private SwiftDrome source repo and published here as GitHub Release assets on each tagged version -- no Apple Developer account or signing involved. Suitable for sideloading tools that don't require a valid Apple signature.
-
-The source can also carry a second entry, **SwiftDrome Nightly**: a build of the newest, still-in-progress version, replaced every time rather than kept as separate versions. It installs as its own app next to the normal one -- separate icon, separate library cache, and its own server login to enter once -- so you can try it without touching the stable install.
-
-### What these builds can't do
-
-A few features depend on how the app is built and signed rather than on the app itself. Everything else works the same in every build.
-
-- **Siri** needs a capability Apple only grants to paid developer accounts. Installed with a free Apple ID, the app works normally and Siri simply doesn't offer it.
-- **iCloud settings sync** has the same requirement. Without it, Settings > Integrations > iCloud says it isn't available in this build.
-- **Shortcuts actions** don't show up in the Shortcuts app in these builds yet: the tool that builds them can't produce the list iOS reads them from.
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
 
@@ -69,7 +47,7 @@ If you enjoy SwiftDrome, you can [buy me a coffee](https://buymeacoffee.com/acea
 - Sleep timer, AirPlay, Lock Screen controls with a heart to favourite the song, and music that comes back by itself after a phone call or an alarm. Spoken directions from a navigation app can pause the music instead of talking over it.
 - **Pick up where another device left off.** If something is playing elsewhere and reports to your server, Home offers to continue it here, songs you queued included.
 - **Jams**: listen together with people nearby, over Wi-Fi or Bluetooth. Guests join with a code, add songs and skip, while the music plays on the host's phone.
-- **Siri and Shortcuts**: ask Siri to play a song, album, artist, playlist, genre or show, and build automations from more than twenty actions. See [What these builds can't do](#what-these-builds-cant-do) first.
+- **Siri and Shortcuts**: ask Siri to play a song, album, artist, playlist, genre or show, and build automations from more than twenty actions.
 - Play counts and scrobbling, which you can turn off, and a choice of how far into a song a play counts.
 - **Last.fm mixes**: with your own Last.fm API key, Home gets Made For You mixes and Similar Artists shelves built from your own library.
 
@@ -89,8 +67,8 @@ If you enjoy SwiftDrome, you can [buy me a coffee](https://buymeacoffee.com/acea
 ### Look and feel
 
 - Apple's Liquid Glass on the tab bar, mini player and search field, with plain content behind it. The mini player grows into the full player rather than opening a new screen.
-- Light, dark or automatic, six accent colours, English, German, Spanish, Italian, French and Russian. All of them are set inside the app, so they work the same whether it is installed on the device or running in something like LiveContainer.
-- **iCloud settings sync** keeps your settings and the songs you marked Don't Suggest the same on all your devices, and you choose which of them sync (Settings > Integrations > iCloud; see [What these builds can't do](#what-these-builds-cant-do)).
+- Light, dark or automatic, six accent colours, English, German, Spanish, Italian, French and Russian. All of them are set inside the app.
+- **iCloud settings sync** keeps your settings and the songs you marked Don't Suggest the same on all your devices, and you choose which of them sync (Settings > Integrations > iCloud).
 - Left-handed mode, which mirrors the buttons on album, artist and playlist screens and moves the A to Z strip to the left.
 - Works with VoiceOver, larger text sizes and Reduce Motion.
 - A small pixel-art companion on the mini player. On by default, and switchable off in Settings > Pets.
