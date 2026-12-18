@@ -2,6 +2,40 @@
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-18
+
+- Buy me a coffee is no longer in Settings; it is on the website and the GitHub page instead.
+
+- When the connection drops, playback moves on to your downloaded music again, and right away instead of after half a minute of retries. Skipping after a song could not load no longer empties the player.
+
+- Downloaded songs show their cover without a connection.
+
+- Screens now show a static outline of their content while they load, instead of a spinner, and covers show a placeholder until they arrive. Home's loading shelves start at the left edge like the real ones.
+
+- On Home, the Discover button now sits on the left with its name and moves to the right as an icon once the Home title moves into the bar.
+
+- Discover snippets now play at the same ReplayGain-levelled volume as the rest of your music, instead of some cards being much louder than others.
+
+- Settings: the help texts are much shorter, and screens that explain themselves, such as Home Screen and Navigation, no longer carry any.
+
+- Settings > Home Screen > Other Devices no longer lists a switch for each device.
+
+- iCloud sync now also carries your Discover likes, dislikes and choices, the Home screen switches, shelf size, the auto-queue filters, your Jam name and the listener, radio and decade sources, and you can tap a group to choose exactly which settings in it sync.
+
+- Running inside LiveContainer, the iCloud screen now says settings sync isn't available there, instead of offering a switch that syncs nothing.
+
+- Pulling down to refresh now draws the SwiftDrome logo, which unfolds into a butterfly that flutters while the screen reloads. The album grids opened from Home and the Requests screen can now be refreshed this way too.
+
+- Library > Radio Stations has an alphabet strip on the side to jump straight to a letter.
+
+- Shortcuts: a new Play a Radio Station action tunes in to one of your server's stations, for automations or a Siri phrase of your own.
+
+- Siri plays your server's radio stations: say "Play the radio station Radio Eins on SwiftDrome", or just its name.
+
+- The Radio Stations shelf on Home now shows your most played stations first, and a server with hundreds of stations no longer slows down switching between screens.
+
+- The ListenBrainz and Last.fm shelves on Home appear right away at launch with your last mixes and playlists, instead of staying empty or arriving late and pushing the page down.
+
 ## [1.5.0] - 2026-12-08
 
 - Internet radio: play the radio stations from your server, from a new Home shelf or Library > Radio Stations, in a full player with next and previous to change station and the song playing on the lock screen.
